@@ -1,0 +1,55 @@
+FRED equivalent,Master column,Local source / selection,Combination / limitation
+RPI,ph_RPI,Household income and outlay workbook,Total Income row; annual values repeated within each year; not identical to U.S. personal income.
+INDPRO,ph_INDPRO,VoPI manufacturing CSV,"TOTAL MANUFACTURING / Index row; monthly manufacturing output proxy, not identical index methodology."
+CUMFNS,ph_CUMFNS,Capacity utilization CSV,"MANUFACTURING aggregate, monthly columns only."
+CLF16OV,ph_CLF16OV,Key Employment Indicators CSV,Both-sex labor force count; quarterly observation repeated within that quarter.
+CE16OV,ph_CE16OV,Key Employment Indicators CSV,Both-sex employed count; quarterly observation repeated within that quarter.
+UNRATE,ph_UNRATE,Key Employment Indicators CSV,Derived unemployed / labor force * 100; counts repeated within quarter.
+PAYEMS,ph_PAYEMS,Key Employment Indicators CSV,Both-sex employed persons used as broad total-employment proxy; quarterly value repeated within quarter.
+USGOOD,ph_USGOOD,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+CES1021000001,ph_CES1021000001,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+USCONS,ph_USCONS,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+MANEMP,ph_MANEMP,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+DMANEMP,ph_DMANEMP,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+NDMANEMP,ph_NDMANEMP,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+SRVPRD,ph_SRVPRD,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+USTPU,ph_USTPU,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+USWTRADE,ph_USWTRADE,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+USTRADE,ph_USTRADE,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+USFIRE,ph_USFIRE,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
+USGOVT,ph_USGOVT,1992 PSOC occupation CSV,"Officials of the government occupation only; narrow proxy, not all government workers; classification ends in 2016."
+PERMIT,ph_PERMIT,Building permits 2006–2024 CSVs,"National Residential Number, quarterly totals repeated across three months."
+PERMITNE,ph_PERMITNE,Building permits 2006–2024 CSVs,Sum top-level Luzon region totals including NCR; quarterly totals repeated across three months.
+PERMITS,ph_PERMITS,Building permits 2006–2024 CSVs,Sum top-level Mindanao region totals; quarterly totals repeated across three months.
+PERMITW,ph_PERMITW,Building permits 2006–2024 CSVs,Sum top-level Visayas region totals; quarterly totals repeated across three months.
+DPCERA3M086SBEA,ph_DPCERA3M086SBEA,GDP by expenditure CSV,Household final consumption expenditure at constant 2018 prices; quarterly values repeated within quarter.
+CMRMTSPLx,ph_CMRMTSPLx,VaNSI CSV,C Total Manufacturing / Index row; monthly net-sales index proxy.
+BUSINVx,ph_BUSINVx,Capital Formation CSV,Capital Formation at constant 2000 prices; annual values repeated within year; not business inventories.
+UMCSENTx,ph_UMCSENTx,BSP Consumer Confidence CSV,Overall confidence index; quarter values repeated within quarter.
+M1SL,ph_M1SL,dcs_srf not supplied,Unavailable in workspace; column retained as NaN.
+M2SL,ph_M2SL,dcs_srf not supplied,Unavailable in workspace; column retained as NaN.
+BOGMBASE,ph_BOGMBASE,Reserve Money workbook,"RESERVE MONEY level row, monthly."
+BUSLOANS,ph_BUSLOANS,kbloans2009 workbook,A. For Production by Economic Activity total; broad production-loan proxy.
+REALLN,ph_REALLN,kbloans2009 workbook,Real Estate Activities row.
+NONREVSL,ph_NONREVSL,kbloans2009 workbook,Salary-Based General-Purpose Consumption Loans row.
+DTCOLNVHFNM,ph_DTCOLNVHFNM,kbloans2009 workbook,Motor Vehicle Loans row.
+DTCTHFNM,ph_DTCTHFNM,kbloans2009 workbook,B. For Consumer Loans 3 total row.
+INVEST,ph_INVEST,dcs_srf not supplied,Domestic claims source not supplied; column retained as NaN.
+FEDFUNDS,ph_FEDFUNDS,Target RRP workbook,"BSP target RRP daily rate averaged to month; policy-rate analogue, not U.S. Fed Funds."
+TB3MS,ph_TB3MS,GS-Rates annual workbook,91-day average yield; annual value repeated within year.
+TB6MS,ph_TB6MS,GS-Rates annual workbook,182-day average yield; annual value repeated within year.
+GS5,ph_GS5,GS-Rates annual workbook,5-year average yield; annual value repeated within year.
+GS10,ph_GS10,GS-Rates annual workbook,10-year average yield; annual value repeated within year.
+TB3SMFFM,ph_TB3SMFFM,GS-Rates and Target RRP,"91-day Treasury yield minus monthly BSP RRP rate, matching FRED spread direction."
+TB6SMFFM,ph_TB6SMFFM,GS-Rates and Target RRP,"182-day Treasury yield minus monthly BSP RRP rate, matching FRED spread direction."
+T5YFFM,ph_T5YFFM,GS-Rates and Target RRP,"5-year Treasury yield minus monthly BSP RRP rate, matching FRED spread direction."
+T10YFFM,ph_T10YFFM,GS-Rates and Target RRP,"10-year Treasury yield minus monthly BSP RRP rate, matching FRED spread direction."
+TWEXAFEGSMTHx,ph_TWEXAFEGSMTHx,Effective Exchange Rate workbook,Real Overall monthly index used as broad trade-weighted proxy; baskets/methods differ.
+EXSZUSx,ph_EXSZUSx,dailycrossrates USD cross daily,"Swiss franc rate in USD per CHF, monthly daily-observation average."
+EXJPUSx,ph_EXJPUSx,dailycrossrates USD cross daily,"Japanese yen rate in USD per JPY, monthly daily-observation average."
+EXUSUKx,ph_EXUSUKx,dailycrossrates USD cross daily,"Pound sterling rate in USD per GBP, monthly daily-observation average."
+EXCAUSx,ph_EXCAUSx,dailycrossrates USD cross daily,"Canadian dollar rate in USD per CAD, monthly daily-observation average."
+WPSID61,ph_WPSID61,Quarterly Agriculture PPI CSV,Philippines / Agriculture row; quarterly index repeated within quarter.
+WPSID62,ph_WPSID62,Manufacturing PPI CSV,TOTAL MANUFACTURING / Index row; monthly PPI index.
+CPIAUCSL,ph_CPIAUCSL,All-income-households CPI CSV,Philippines / All Items row; monthly index through Dec-2017 only; used as CPI target.
+Derived target,ph_inflation_yoy_pct,ph_CPIAUCSL,12-month percent change in all-items CPI; first 12 months and dates beyond the CPI source remain missing.
