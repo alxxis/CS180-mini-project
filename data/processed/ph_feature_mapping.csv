@@ -1,4 +1,4 @@
-FRED equivalent,Master column,Local source / selection,Combination / limitation
+Feature,Master column,Local source / selection,Combination / limitation
 RPI,ph_RPI,Household income and outlay workbook,Total Income row; annual values repeated within each year; not identical to U.S. personal income.
 INDPRO,ph_INDPRO,VoPI manufacturing CSV,"TOTAL MANUFACTURING / Index row; monthly manufacturing output proxy, not identical index methodology."
 CUMFNS,ph_CUMFNS,Capacity utilization CSV,"MANUFACTURING aggregate, monthly columns only."
@@ -6,17 +6,6 @@ CLF16OV,ph_CLF16OV,Key Employment Indicators CSV,Both-sex labor force count; qua
 CE16OV,ph_CE16OV,Key Employment Indicators CSV,Both-sex employed count; quarterly observation repeated within that quarter.
 UNRATE,ph_UNRATE,Key Employment Indicators CSV,Derived unemployed / labor force * 100; counts repeated within quarter.
 PAYEMS,ph_PAYEMS,Key Employment Indicators CSV,Both-sex employed persons used as broad total-employment proxy; quarterly value repeated within quarter.
-USGOOD,ph_USGOOD,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-CES1021000001,ph_CES1021000001,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-USCONS,ph_USCONS,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-MANEMP,ph_MANEMP,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-DMANEMP,ph_DMANEMP,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-NDMANEMP,ph_NDMANEMP,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-SRVPRD,ph_SRVPRD,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-USTPU,ph_USTPU,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-USWTRADE,ph_USWTRADE,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-USTRADE,ph_USTRADE,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
-USFIRE,ph_USFIRE,Occupation files are not industry files,"No direct series: supplied employment file is by occupation, not industry; left NaN rather than fabricate an industry crosswalk."
 USGOVT,ph_USGOVT,1992 PSOC occupation CSV,"Officials of the government occupation only; narrow proxy, not all government workers; classification ends in 2016."
 PERMIT,ph_PERMIT,Building permits 2006–2024 CSVs,"National Residential Number, quarterly totals repeated across three months."
 PERMITNE,ph_PERMITNE,Building permits 2006–2024 CSVs,Sum top-level Luzon region totals including NCR; quarterly totals repeated across three months.
@@ -26,15 +15,15 @@ DPCERA3M086SBEA,ph_DPCERA3M086SBEA,GDP by expenditure CSV,Household final consum
 CMRMTSPLx,ph_CMRMTSPLx,VaNSI CSV,C Total Manufacturing / Index row; monthly net-sales index proxy.
 BUSINVx,ph_BUSINVx,Capital Formation CSV,Capital Formation at constant 2000 prices; annual values repeated within year; not business inventories.
 UMCSENTx,ph_UMCSENTx,BSP Consumer Confidence CSV,Overall confidence index; quarter values repeated within quarter.
-M1SL,ph_M1SL,dcs_srf not supplied,Unavailable in workspace; column retained as NaN.
-M2SL,ph_M2SL,dcs_srf not supplied,Unavailable in workspace; column retained as NaN.
-BOGMBASE,ph_BOGMBASE,Reserve Money workbook,"RESERVE MONEY level row, monthly."
-BUSLOANS,ph_BUSLOANS,kbloans2009 workbook,A. For Production by Economic Activity total; broad production-loan proxy.
-REALLN,ph_REALLN,kbloans2009 workbook,Real Estate Activities row.
-NONREVSL,ph_NONREVSL,kbloans2009 workbook,Salary-Based General-Purpose Consumption Loans row.
-DTCOLNVHFNM,ph_DTCOLNVHFNM,kbloans2009 workbook,Motor Vehicle Loans row.
-DTCTHFNM,ph_DTCTHFNM,kbloans2009 workbook,B. For Consumer Loans 3 total row.
-INVEST,ph_INVEST,dcs_srf not supplied,Domestic claims source not supplied; column retained as NaN.
+M1SL,ph_M1SL,dcs_srf.xlsx,"M1 (3.a + 3.b) level row; monthly, million Philippine pesos."
+M2SL,ph_M2SL,dcs_srf.xlsx,"M2 (M1 + 3.c) level row; monthly, million Philippine pesos."
+BOGMBASE,ph_BOGMBASE,Reserve Money (Currency in circulation plus total reserve balances held at the central bank).xlsx,"RESERVE MONEY level row; monthly, million Philippine pesos."
+BUSLOANS,ph_BUSLOANS,kbloans2009.xlsx,"I. Residents / A. For Production by Economic Activity; monthly, million Philippine pesos."
+REALLN,ph_REALLN,kbloans2009.xlsx,"I. Residents / A. For Production by Economic Activity / 12. Real Estate Activities; monthly, million Philippine pesos."
+NONREVSL,ph_NONREVSL,kbloans2009.xlsx,"I. Residents / B. For Consumer Loans / 3. Salary-Based General-Purpose Consumption Loans; monthly, million Philippine pesos."
+DTCOLNVHFNM,ph_DTCOLNVHFNM,kbloans2009.xlsx,"I. Residents / B. For Consumer Loans / 2. Motor Vehicle Loans; monthly, million Philippine pesos."
+DTCTHFNM,ph_DTCTHFNM,kbloans2009.xlsx,"Total Loans Outstanding to Residents / Gross of RRPs; monthly, million Philippine pesos."
+INVEST,ph_INVEST,dcs_srf.xlsx,"2. Domestic Claims level row; broad domestic-claims proxy, not securities-only; monthly, million Philippine pesos."
 FEDFUNDS,ph_FEDFUNDS,Target RRP workbook,"BSP target RRP daily rate averaged to month; policy-rate analogue, not U.S. Fed Funds."
 TB3MS,ph_TB3MS,GS-Rates annual workbook,91-day average yield; annual value repeated within year.
 TB6MS,ph_TB6MS,GS-Rates annual workbook,182-day average yield; annual value repeated within year.
@@ -51,5 +40,16 @@ EXUSUKx,ph_EXUSUKx,dailycrossrates USD cross daily,"Pound sterling rate in USD p
 EXCAUSx,ph_EXCAUSx,dailycrossrates USD cross daily,"Canadian dollar rate in USD per CAD, monthly daily-observation average."
 WPSID61,ph_WPSID61,Quarterly Agriculture PPI CSV,Philippines / Agriculture row; quarterly index repeated within quarter.
 WPSID62,ph_WPSID62,Manufacturing PPI CSV,TOTAL MANUFACTURING / Index row; monthly PPI index.
-CPIAUCSL,ph_CPIAUCSL,All-income-households CPI CSV,Philippines / All Items row; monthly index through Dec-2017 only; used as CPI target.
+CPIAUCSL,ph_CPIAUCSL,All-income-households CPI CSVs (1994 backcast + 2018 onward),Philippines / All Items row; monthly CPI target through Nov-2026.
+occ2012_total,ph_occ2012_total,2012 PSOC employed persons CSV,Philippines / Total; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_managers,ph_occ2012_managers,2012 PSOC employed persons CSV,Philippines / Managers; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_professionals,ph_occ2012_professionals,2012 PSOC employed persons CSV,Philippines / Professionals; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_technicians_and_associate_professionals,ph_occ2012_technicians_and_associate_professionals,2012 PSOC employed persons CSV,Philippines / Technicians And Associate Professionals; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_clerical_support_workers,ph_occ2012_clerical_support_workers,2012 PSOC employed persons CSV,Philippines / Clerical Support Workers; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_service_and_sales_workers,ph_occ2012_service_and_sales_workers,2012 PSOC employed persons CSV,Philippines / Service And Sales Workers; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_skilled_agricultural_forestry_and_fishery_workers,ph_occ2012_skilled_agricultural_forestry_and_fishery_workers,2012 PSOC employed persons CSV,Philippines / Skilled Agricultural Forestry And Fishery Workers; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_craft_and_related_trades_workers,ph_occ2012_craft_and_related_trades_workers,2012 PSOC employed persons CSV,Philippines / Craft And Related Trades Workers; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_plant_and_machine_operators_and_assemblers,ph_occ2012_plant_and_machine_operators_and_assemblers,2012 PSOC employed persons CSV,Philippines / Plant And Machine Operators And Assemblers; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_elementary_occupations,ph_occ2012_elementary_occupations,2012 PSOC employed persons CSV,Philippines / Elementary Occupations; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
+occ2012_armed_forces_occupations,ph_occ2012_armed_forces_occupations,2012 PSOC employed persons CSV,Philippines / Armed Forces Occupations; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
 Derived target,ph_inflation_yoy_pct,ph_CPIAUCSL,12-month percent change in all-items CPI; first 12 months and dates beyond the CPI source remain missing.
