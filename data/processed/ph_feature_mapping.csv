@@ -41,6 +41,39 @@ EXCAUSx,ph_EXCAUSx,dailycrossrates USD cross daily,"Canadian dollar rate in USD 
 WPSID61,ph_WPSID61,Quarterly Agriculture PPI CSV,Philippines / Agriculture row; quarterly index repeated within quarter.
 WPSID62,ph_WPSID62,Manufacturing PPI CSV,TOTAL MANUFACTURING / Index row; monthly PPI index.
 CPIAUCSL,ph_CPIAUCSL,All-income-households CPI CSVs (1994 backcast + 2018 onward),Philippines / All Items row; monthly CPI target through Nov-2026.
+FX_PHP_PER_USD,ph_FX_PHP_PER_USD,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one US dollar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_JPY,ph_FX_PHP_PER_JPY,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Japanese yen; historical rate may include redenominations or regime changes.
+FX_PHP_PER_GBP,ph_FX_PHP_PER_GBP,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Pound sterling; historical rate may include redenominations or regime changes.
+FX_PHP_PER_HKD,ph_FX_PHP_PER_HKD,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Hongkong dollar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_CHF,ph_FX_PHP_PER_CHF,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Swiss franc; historical rate may include redenominations or regime changes.
+FX_PHP_PER_CAD,ph_FX_PHP_PER_CAD,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Canadian dollar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_SGD,ph_FX_PHP_PER_SGD,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Singapore dollar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_AUD,ph_FX_PHP_PER_AUD,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Australian dollar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_BHD,ph_FX_PHP_PER_BHD,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Bahrain dinar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_SAR,ph_FX_PHP_PER_SAR,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Saudi riyal; historical rate may include redenominations or regime changes.
+FX_PHP_PER_BND,ph_FX_PHP_PER_BND,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Brunei dollar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_IDR,ph_FX_PHP_PER_IDR,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Indonesian rupiah; historical rate may include redenominations or regime changes.
+FX_PHP_PER_THB,ph_FX_PHP_PER_THB,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Thai baht; historical rate may include redenominations or regime changes.
+FX_PHP_PER_AED,ph_FX_PHP_PER_AED,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one UAE dirham; historical rate may include redenominations or regime changes.
+FX_PHP_PER_KRW,ph_FX_PHP_PER_KRW,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one S.Korean won; historical rate may include redenominations or regime changes.
+FX_PHP_PER_CNY,ph_FX_PHP_PER_CNY,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Chinese yuan; historical rate may include redenominations or regime changes.
+FX_PHP_PER_ARS,ph_FX_PHP_PER_ARS,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Argentinian peso; historical rate may include redenominations or regime changes.
+FX_PHP_PER_BRL,ph_FX_PHP_PER_BRL,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Brazilian real; historical rate may include redenominations or regime changes.
+FX_PHP_PER_DKK,ph_FX_PHP_PER_DKK,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Danish kroner; historical rate may include redenominations or regime changes.
+FX_PHP_PER_INR,ph_FX_PHP_PER_INR,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Indian rupee; historical rate may include redenominations or regime changes.
+FX_PHP_PER_MYR,ph_FX_PHP_PER_MYR,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Malaysian ringgit; historical rate may include redenominations or regime changes.
+FX_PHP_PER_MXN,ph_FX_PHP_PER_MXN,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Mexican new peso; historical rate may include redenominations or regime changes.
+FX_PHP_PER_NZD,ph_FX_PHP_PER_NZD,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one New Zealand dollar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_NOK,ph_FX_PHP_PER_NOK,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Norwegian kroner; historical rate may include redenominations or regime changes.
+FX_PHP_PER_PKR,ph_FX_PHP_PER_PKR,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Pakistani rupee; historical rate may include redenominations or regime changes.
+FX_PHP_PER_ZAR,ph_FX_PHP_PER_ZAR,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one S.African rand; historical rate may include redenominations or regime changes.
+FX_PHP_PER_SEK,ph_FX_PHP_PER_SEK,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Swedish kroner; historical rate may include redenominations or regime changes.
+FX_PHP_PER_SYP,ph_FX_PHP_PER_SYP,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Syrian pound; historical rate may include redenominations or regime changes.
+FX_PHP_PER_TWD,ph_FX_PHP_PER_TWD,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one New Taiwan dollar; historical rate may include redenominations or regime changes.
+FX_PHP_PER_VES,ph_FX_PHP_PER_VES,dailycrossrates peso cross daily,Monthly mean of daily Philippine pesos per one Venezuelan bolivar; historical rate may include redenominations or regime changes.
+RM_CURRENCY_IN_CIRCULATION,ph_RM_CURRENCY_IN_CIRCULATION,Reserve Money workbook,"Currency in Circulation level; monthly, million Philippine pesos."
+RM_LIABILITIES_OTHER_DEPOSITORY_CORPORATIONS,ph_RM_LIABILITIES_OTHER_DEPOSITORY_CORPORATIONS,Reserve Money workbook,"Liabilities to Other Depository Corporations level; monthly, million Philippine pesos."
+RM_LIABILITIES_OTHER_SECTORS,ph_RM_LIABILITIES_OTHER_SECTORS,Reserve Money workbook,"Liabilities to Other Sectors level; monthly, million Philippine pesos."
 occ2012_total,ph_occ2012_total,2012 PSOC employed persons CSV,Philippines / Total; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
 occ2012_managers,ph_occ2012_managers,2012 PSOC employed persons CSV,Philippines / Managers; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
 occ2012_professionals,ph_occ2012_professionals,2012 PSOC employed persons CSV,Philippines / Professionals; quarterly observation repeated within each quarter; source coverage April 2016 to September 2026.
