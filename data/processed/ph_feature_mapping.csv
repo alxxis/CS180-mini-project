@@ -8,10 +8,10 @@ CE16OV,ph_CE16OV,Key Employment Indicators CSV,Both-sex employed count; quarterl
 UNRATE,ph_UNRATE,Key Employment Indicators CSV,Derived unemployed / labor force * 100; counts repeated within quarter.
 PAYEMS,ph_PAYEMS,Key Employment Indicators CSV,Both-sex employed persons used as broad total-employment proxy; quarterly value repeated within quarter.
 USGOVT,ph_USGOVT,1992 PSOC occupation CSV,"Officials of the government occupation only; narrow proxy, not all government workers; classification ends in 2016."
-PERMIT,ph_PERMIT,Building permits 2006–2024 CSVs,"National Residential Number, quarterly totals repeated across three months."
-PERMITNE,ph_PERMITNE,Building permits 2006–2024 CSVs,Sum top-level Luzon region totals including NCR; quarterly totals repeated across three months.
-PERMITS,ph_PERMITS,Building permits 2006–2024 CSVs,Sum top-level Mindanao region totals; quarterly totals repeated across three months.
-PERMITW,ph_PERMITW,Building permits 2006–2024 CSVs,Sum top-level Visayas region totals; quarterly totals repeated across three months.
+PERMIT,ph_PERMIT,Building permits 2006–2026 CSVs,"National Residential Number; quarterly counts repeated across three months where quarterly files are used, and monthly values used directly for 2026."
+PERMITNE,ph_PERMITNE,Building permits 2006–2026 CSVs,"Sum of top-level Luzon region counts including NCR; quarterly counts repeated across three months, with monthly values used directly for 2026."
+PERMITS,ph_PERMITS,Building permits 2006–2026 CSVs,"Sum of top-level Mindanao region counts; quarterly counts repeated across three months, with monthly values used directly for 2026."
+PERMITW,ph_PERMITW,Building permits 2006–2026 CSVs,"Sum of top-level Visayas region counts; quarterly counts repeated across three months, with monthly values used directly for 2026."
 DPCERA3M086SBEA,ph_DPCERA3M086SBEA,GDP by expenditure CSV,Household final consumption expenditure at constant 2018 prices; quarterly values repeated within quarter.
 CMRMTSPLx,ph_CMRMTSPLx,VaNSI CSV,C Total Manufacturing / Index row; monthly net-sales index proxy.
 BUSINVx,ph_BUSINVx,Capital Formation CSV,Capital Formation at constant 2000 prices; annual values repeated within year; not business inventories.
