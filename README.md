@@ -17,3 +17,4 @@ Note that adding certain features may cause the dataset to be too small. Our cod
 - scikit-learn
 - numPy
 - statsmodels
+- matplotlib
